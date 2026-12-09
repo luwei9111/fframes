@@ -1,0 +1,47 @@
+{
+  "title": "FFrames Lottie Sample",
+  "result": "pass",
+  "source_repository": "https://github.com/luwei9111/fframes",
+  "source_example": "examples/lottie",
+  "render_range_seconds": {
+    "start": 0.0,
+    "end": 6.0
+  },
+  "measurements": {
+    "duration_seconds": 6.0,
+    "width": 540,
+    "height": 960,
+    "frame_rate": 60,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_channels": 2,
+    "audio_sample_rate": 44100,
+    "integrated_loudness_lufs": -13.49,
+    "true_peak_dbtp": -1.26,
+    "clipped_samples": 0,
+    "file_size_bytes": 1430702
+  },
+  "checks": {
+    "render_completed": true,
+    "video_stream_present": true,
+    "audio_stream_present": true,
+    "duration_matches_requested_range": true,
+    "no_missing_media": true,
+    "no_clipped_audio_samples": true,
+    "review_sheet_present": true,
+    "review_sheet_inspected": true
+  },
+  "visual_review": {
+    "status": "pass",
+    "observations": [
+      "All twelve sampled frames contain composed imagery.",
+      "Typography remains within the portrait canvas.",
+      "The transition from the Hook scene to the Grid scene is represented.",
+      "No unintended crop, empty frame, or malformed composite is visible."
+    ],
+    "understood_warnings": [
+      "Pop detection identifies intentional confetti, emoji, and Lottie animation changes.",
+      "The Tiny-Skia empty-path warning originates from vector animation data and produced no visible defect in the review sheet."
+    ]
+  }
+}
